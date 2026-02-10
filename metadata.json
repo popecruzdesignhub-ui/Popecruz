@@ -1,0 +1,5 @@
+{
+  "name": "Psychology Trade",
+  "description": "A concept trading platform for mental attributes using the Gemini API for insights.",
+  "requestFramePermissions": []
+}
